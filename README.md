@@ -10,7 +10,7 @@ Trabalho final de INF1771 – Inteligência Artificial (PUC-Rio).
 | Gabriel Paes Leme | 2321248 |
 
 **Repositório:** https://github.com/guigarolim/INF1771-T4
-**Nome do bot no placar:** `Guilherme e Gabriel`
+**Nome do bot no placar:** `Solta o Arrascaeta`
 
 ## Como executar
 
@@ -24,7 +24,7 @@ Na pasta do projeto:
 | Linux / macOS | `python3.11 Program.py` |
 
 - O ponto de entrada é o `Program.py` original do DevKit.
-- **Servidor:** `atari.icad.puc-rio.br`, porta `8888`, definidos em `Bot.py` (atributos `host` e `port` da classe `Bot`). Para outro servidor, altere só o `host`.
+- **Servidor:** `192.168.1.3`, porta `8888`, definidos em `Bot.py` (atributos `host` e `port` da classe `Bot`). Para usar o servidor de treino, troque o `host` por `atari.icad.puc-rio.br`.
 - O log das ações aparece na tela e também é gravado em `partida_AAAAMMDD_HHMMSS.log`.
 - O programa participa de todas as partidas seguidas e não termina sozinho (Ctrl+C para encerrar).
 - **Mantenha o programa aberto entre as partidas:** a memória de tesouros vale enquanto ele estiver rodando.

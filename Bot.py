@@ -35,8 +35,8 @@ class Bot():
 
     #Descomente para escolher uma cor
     #botcolor = (255,0,0)  # BOT COLOR
-    name = "Guilherme e Gabriel" # BOT NAME (nome exibido no placar)
-    host = "atari.icad.puc-rio.br" # SERVER
+    name = "Solta o Arrascaeta" # BOT NAME (nome exibido no placar)
+    host = "192.168.1.3" # SERVER (servidor de treino: "atari.icad.puc-rio.br")
     port = 8888
 
     client = None
