@@ -1,0 +1,3 @@
+# arquivos gerados na execucao (os .pyc do DevKit em Socket/, dto/ e Map/ devem ser mantidos)
+__pycache__/
+*.log
